@@ -23,6 +23,6 @@
 - 输入博客主题 → 智能体自动生成大纲 → 自动扩充正文 → 获取完整博客内容
 
 ## 四、部署信息
-- 部署平台：（填Dify或Coze）
+- 部署平台：（Dify）
 - 智能体访问地址：（粘贴你复制的公开链接）
 - 项目GitHub仓库：https://github.com/Ayauu0/blog-workflow-demo
